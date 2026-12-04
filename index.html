@@ -1,0 +1,42 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Project Break 1: Dashboard</title>
+  </head>
+  <body>
+    <header>
+      <nav></nav>
+    </header>
+    <main>
+      <section class="clock-container">
+        <h2>Reloj</h2>
+      </section>
+      <section class="weather-container">
+        <h2>Consulta mi tiempo</h2>
+      </section>
+      <section class="password-container">
+        <h2>Genera tu contraseña segura</h2>
+        <div id="passwordForm" class="passwordForm">
+          <label for="length"
+            >Numero de caracteres de la Contraseña (12-50)</label
+          >
+          <input
+            type="number"
+            id="length"
+            name="length"
+            min="12"
+            max="50"
+            value="12"
+          />
+          <button type="button">Generar Contraseña</button>
+          <div id="passwordResult" class="password-result"></div>
+        </div>
+      </section>
+      <section class="links-container">
+        <h2>Añade tu enlace</h2>
+      </section>
+    </main>
+    <footer id="footerWidget">footer</footer>
+  </body>
+</html>
