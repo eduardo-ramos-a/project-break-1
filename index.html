@@ -3,6 +3,8 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Project Break 1: Dashboard</title>
+    <!-- <link rel="stylesheet" href="./css/reset.css" /> -->
+    <link rel="stylesheet" href="./css/styles.css" />
   </head>
   <body>
     <header>
@@ -11,12 +13,9 @@
     <main>
       <section class="clock-container">
         <h2>Reloj</h2>
+
+        <div id="clock-display-container"></div>
         <div id="date-display-container">Fecha</div>
-        <div id="clock-display-container">
-          <ul class="realtime-clock-display">
-            Reloj
-          </ul>
-        </div>
         <div id="phrase-display-container"></div>
       </section>
       <section class="weather-container">
@@ -41,7 +40,9 @@
             max="50"
             value="12"
           />
-          <button type="button">Generar Contraseña</button>
+          <button type="button" id="generate-password">
+            Generar Contraseña
+          </button>
           <div id="password-result" class="password-result"></div>
         </div>
       </section>
@@ -65,8 +66,24 @@
         <ul id="link-list-container"></ul>
       </section>
     </main>
-    <!-- <footer id="footerWidget">Eduardo Ramos - 2026</footer> -->
+    <footer id="footerWidget">
+      <nav>
+        <a href="./clock.html"
+          ><img src="./assets/img/clock.svg" alt="clock"
+        /></a>
+        <a href="./pass-generator.html"
+          ><img src="./assets/img/password.svg" alt="lock"
+        /></a>
+        <a href="./url-list.html"
+          ><img src="./assets/img/url.svg" alt="link"
+        /></a>
+        <a href="./weather.html"
+          ><img src="./assets/img/weather.svg" alt="cloud"
+        /></a>
+      </nav>
+    </footer>
     <!-- <script type="module" src="./js/script.js"></script> -->
     <script src="./js/clock.js"></script>
+    <script src="./js/pass-generator.js"></script>
   </body>
 </html>
