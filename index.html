@@ -11,13 +11,23 @@
     <main>
       <section class="clock-container">
         <h2>Reloj</h2>
+        <div id="clock-display-container">
+          <ul class="realtime-clock-display">
+            Reloj
+          </ul>
+        </div>
       </section>
       <section class="weather-container">
         <h2>Consulta mi tiempo</h2>
+        <div id="weather-display">
+          <ul>
+            weather widget
+          </ul>
+        </div>
       </section>
       <section class="password-container">
         <h2>Genera tu contraseña segura</h2>
-        <div id="passwordForm" class="passwordForm">
+        <div id="password-form" class="passwordForm">
           <label for="length"
             >Numero de caracteres de la Contraseña (12-50)</label
           >
@@ -30,13 +40,30 @@
             value="12"
           />
           <button type="button">Generar Contraseña</button>
-          <div id="passwordResult" class="password-result"></div>
+          <div id="password-result" class="password-result"></div>
         </div>
       </section>
       <section class="links-container">
         <h2>Añade tu enlace</h2>
+        <div id="link-input">
+          <input
+            type="text"
+            name="linkInput"
+            id="link-input-name"
+            placeholder="Nombre del enlace"
+          />
+          <input
+            type="text"
+            name="linkUrl"
+            id="link-url-input"
+            placeholder="URL del enlace"
+          />
+          <button id="add-link-button">Añadir enlace</button>
+        </div>
+        <ul id="link-list-container"></ul>
       </section>
     </main>
-    <footer id="footerWidget">footer</footer>
+    <!-- <footer id="footerWidget">Eduardo Ramos - 2026</footer> -->
+    <script type="module" src="./js/script.js"></script>
   </body>
 </html>
