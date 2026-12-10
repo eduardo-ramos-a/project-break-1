@@ -27,11 +27,10 @@ function createLinkItem(name, url) {
 
   deleteButton.textContent = "X";
   deleteButton.addEventListener("click", () => {
-    const updatedLinks = savedLinks.filter(
+    savedLinks = savedLinks.filter(
       (link) => link.name !== name || link.url !== url,
     );
-    savedLinks = updatedLinks;
-    localStorage.setItem("links", JSON.stringify(updatedLinks));
+    localStorage.setItem("links", JSON.stringify(savedLinks));
     linkList.removeChild(linkItem);
   });
 
