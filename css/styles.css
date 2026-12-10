@@ -1,5 +1,74 @@
-#footerWidget img {
-  filter: invert(1);
-  width: 40px;
-  opacity: 1;
+@import url("https://fonts.googleapis.com/css2?family=VT323&display=swap");
+
+:root {
+  --icon-size: 40px;
+  --color-desktop: #9c9ccf;
+  --color-window: #dddddd;
+  --color-border: #000;
+  --color-text: #2b2b3a;
+  --color-accent: #8fd3c7;
+  --color-icon: #2b2b3a;
+}
+
+.icon {
+  display: block;
+  width: var(--icon-size);
+  height: var(--icon-size);
+  background-color: var(--color-icon);
+  mask: var(--icon) center / contain no-repeat;
+}
+
+.icon-clock {
+  --icon: url(../assets/img/clock.svg);
+}
+.icon-password {
+  --icon: url(../assets/img/password.svg);
+}
+.icon-url-list {
+  --icon: url(../assets/img/url.svg);
+}
+.icon-weather {
+  --icon: url(../assets/img/weather.svg);
+}
+
+.icon-home {
+  --icon: url(../assets/img/home.svg);
+}
+
+a:hover .icon {
+  background-color: var(--color-accent);
+}
+
+body {
+  background-color: var(--color-desktop);
+  font-family: "VT323", monospace, sans-serif;
+  font-style: normal;
+  font-weight: 600;
+}
+
+.window {
+  border: 1px;
+  box-shadow: 2px 2px 0 var(--color-border);
+}
+
+.window h2 {
+  background: repeating-linear-gradient();
+  text-align: center;
+}
+
+main {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 10px;
+}
+
+button:active {
+  border: 1px;
+  background-color: var(--color-window);
+}
+
+footer {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
 }

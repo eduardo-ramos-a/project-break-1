@@ -9,7 +9,7 @@ addLinkBtn.addEventListener("click", () => {
   const name = linkName.value;
   let url = linkInput.value;
 
-  if (!url.startsWith("https://") && url) {
+  if (url && !url.startsWith("https://")) {
     url = "https://" + url;
   }
 

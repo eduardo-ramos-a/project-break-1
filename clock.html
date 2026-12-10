@@ -3,28 +3,28 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>clock</title>
-    <!-- <link rel="stylesheet" href="./css/reset.css" /> -->
+    <link rel="stylesheet" href="./css/reset.css" />
     <link rel="stylesheet" href="./css/styles.css" />
   </head>
   <body>
     <header>
-      <a href="index.html">
-        <img src="./assets/img/home.svg" alt="goHome" />
-        <h2>GO HOME</h2>
+      <a href="./index.html" aria-label="home">
+        <span class="icon icon-home"></span>
+        <h2>Inicio</h2>
       </a>
-
-      <main>
-        <div class="clock-digital">
-          <h1>Son las...</h1>
-
-          <div id="clock-display-container"></div>
-          <h2>Del dia</h2>
-          <div id="date-display-container">Fecha</div>
-          <h2>Te recomiendo</h2>
-          <div id="phrase-display-container"></div>
-        </div>
-      </main>
     </header>
+    <main>
+      <div class="clock-digital">
+        <h1>Son las...</h1>
+
+        <div id="clock-display-container"></div>
+
+        <div id="date-display-container">Fecha</div>
+
+        <div id="phrase-display-container"></div>
+      </div>
+    </main>
+
     <script src="./js/clock.js"></script>
   </body>
 </html>

@@ -1,9 +1,10 @@
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Project Break 1: Dashboard</title>
-    <!-- <link rel="stylesheet" href="./css/reset.css" /> -->
+    <link rel="stylesheet" href="./css/reset.css" />
     <link rel="stylesheet" href="./css/styles.css" />
   </head>
   <body>
@@ -11,14 +12,14 @@
       <nav></nav>
     </header>
     <main>
-      <section class="clock-container">
+      <section class="window clock-container">
         <h2>Reloj</h2>
 
         <div id="clock-display-container"></div>
         <div id="date-display-container">Fecha</div>
         <div id="phrase-display-container"></div>
       </section>
-      <section class="weather-container">
+      <section class="window weather-container">
         <h2>Consulta mi tiempo</h2>
         <div id="weather-display">
           <ul>
@@ -26,7 +27,7 @@
           </ul>
         </div>
       </section>
-      <section class="password-container">
+      <section class="window password-container">
         <h2>Genera tu contraseña segura</h2>
         <div id="password-form" class="passwordForm">
           <label for="length"
@@ -46,7 +47,7 @@
           <div id="password-result" class="password-result"></div>
         </div>
       </section>
-      <section class="links-container">
+      <section class="window links-container">
         <h2>Añade tu enlace</h2>
         <div id="link-input">
           <input
@@ -68,18 +69,18 @@
     </main>
     <footer id="footerWidget">
       <nav>
-        <a href="./clock.html"
-          ><img src="./assets/img/clock.svg" alt="clock"
-        /></a>
-        <a href="./pass-generator.html"
-          ><img src="./assets/img/password.svg" alt="lock"
-        /></a>
-        <a href="./url-list.html"
-          ><img src="./assets/img/url.svg" alt="link"
-        /></a>
-        <a href="./weather.html"
-          ><img src="./assets/img/weather.svg" alt="cloud"
-        /></a>
+        <a href="./clock.html" aria-label="reloj">
+          <span class="icon icon-clock"></span>
+        </a>
+        <a href="./pass-generator.html" aria-label="password">
+          <span class="icon icon-password"></span>
+        </a>
+        <a href="./url-list.html" aria-label="lista de enlaces">
+          <span class="icon icon-url-list"></span>
+        </a>
+        <a href="./weather.html" aria-label="tiempo">
+          <span class="icon icon-weather"></span>
+        </a>
       </nav>
     </footer>
     <!-- <script type="module" src="./js/script.js"></script> -->
