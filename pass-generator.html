@@ -1,0 +1,33 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Password Generatos</title>
+  </head>
+  <body>
+    <header><nav></nav></header>
+    <main>
+      <section class="password-container">
+        <h2>Genera tu contraseña segura</h2>
+        <div id="password-form" class="passwordForm">
+          <label for="length"
+            >Numero de caracteres de la Contraseña (12-50)</label
+          >
+          <input
+            type="number"
+            id="length"
+            name="length"
+            min="12"
+            max="50"
+            value="12"
+          />
+          <button type="button" id="generate-password">
+            Generar Contraseña
+          </button>
+          <div id="password-result" class="password-result"></div>
+        </div>
+      </section>
+    </main>
+    <script src="./js/pass-generator.js"></script>
+  </body>
+</html>
