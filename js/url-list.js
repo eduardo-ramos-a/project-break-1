@@ -7,7 +7,11 @@ let savedLinks = JSON.parse(localStorage.getItem("links")) ?? [];
 
 addLinkBtn.addEventListener("click", () => {
   const name = linkName.value;
-  const url = linkInput.value;
+  let url = linkInput.value;
+
+  if (!url.startsWith("https://") && url) {
+    url = "https://" + url;
+  }
 
   if (name && url) {
     savedLinks.push({ name, url });
