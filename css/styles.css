@@ -43,6 +43,8 @@ body {
   background-color: var(--color-desktop);
   font-family: "VT323", monospace, sans-serif;
   font-style: normal;
+  color: var(--color-text);
+  font-size: 20px;
 }
 
 .window {
@@ -53,9 +55,10 @@ body {
 }
 
 .window h2 {
-  background:
-    repeating-linear-gradient(--color-window) 0 3px,
-    #999 3px 4px;
+  background: repeating-linear-gradient(
+    var(--color-window) 0 3px,
+    #999 3px 4px
+  );
   text-align: center;
   margin: -12px -12px 12px;
   border-bottom: 1px solid var(--color-border);
@@ -64,6 +67,8 @@ body {
 main {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  max-width: 880px;
+  margin: 0 auto;
   gap: 10px;
   padding: 16px;
 }
@@ -86,15 +91,46 @@ button:active {
   box-shadow: none;
 }
 
-footer {
-  display: flex;
-  justify-content: center;
-  gap: 10px;
-}
-
 #footerWidget nav {
   display: flex;
   justify-content: center;
   gap: 10px;
   padding: 12px;
+}
+
+#clock-display-container {
+  font-size: 48px;
+  text-align: center;
+}
+
+#date-display-container {
+  font-size: 25px;
+  text-align: center;
+}
+
+#phrase-display-container {
+  text-align: center;
+}
+
+#link-list-container li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 4px 0;
+  border-bottom: 1px dotted var(--color-border);
+}
+
+#link-list-container a {
+  text-decoration: underline;
+}
+
+#link-input,
+#password-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+#link-input input {
+  flex: 1 1 140px;
 }
