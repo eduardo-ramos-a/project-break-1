@@ -43,32 +43,58 @@ body {
   background-color: var(--color-desktop);
   font-family: "VT323", monospace, sans-serif;
   font-style: normal;
-  font-weight: 600;
 }
 
 .window {
-  border: 1px;
+  border: 1px solid var(--color-border);
+  background-color: var(--color-window);
+  padding: 12px;
   box-shadow: 2px 2px 0 var(--color-border);
 }
 
 .window h2 {
-  background: repeating-linear-gradient();
+  background:
+    repeating-linear-gradient(--color-window) 0 3px,
+    #999 3px 4px;
   text-align: center;
+  margin: -12px -12px 12px;
+  border-bottom: 1px solid var(--color-border);
 }
 
 main {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
   gap: 10px;
+  padding: 16px;
+}
+
+button,
+input {
+  border: 1px solid var(--color-border);
+  background-color: white;
+  padding: 4px 8px;
+}
+
+button {
+  background-color: var(--color-window);
+  box-shadow: 1px 1px 0 var(--color-border);
 }
 
 button:active {
-  border: 1px;
-  background-color: var(--color-window);
+  background-color: var(--color-text);
+  color: var(--color-window);
+  box-shadow: none;
 }
 
 footer {
   display: flex;
   justify-content: center;
   gap: 10px;
+}
+
+#footerWidget nav {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px;
 }
