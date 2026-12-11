@@ -1,3 +1,4 @@
+const indexPage = document.getElementById("index-page");
 const clock = () => {
   const date = new Date();
   const hour = date.getHours();
@@ -18,8 +19,10 @@ const clock = () => {
   clockContainer.innerText = outputTime;
   dateContainer.innerText = formattedDate;
 
-  const phrase = phrases(hour);
-  phraseContainer.innerText = phrase;
+  if (!indexPage) {
+    const phrase = phrases(hour);
+    phraseContainer.innerText = phrase;
+  }
 };
 
 const outputDate = (date) => {
@@ -36,19 +39,19 @@ const outputDate = (date) => {
 
 function phrases(hour) {
   if (hour >= 0 && hour <= 7) {
-    return `Es hora de descansar. Apaga y sigue mañana`;
+    return `Voy a hacer que no te veo. Apaga y sigue mañana`;
   } else if (hour > 7 && hour <= 12) {
     return `Buenos días, desayuna fuerte y a darle al código`;
   } else if (hour > 12 && hour <= 14) {
     return `Sigue un poco más, pero no olvides comer algo`;
   } else if (hour > 14 && hour <= 16) {
-    return `Espero que hayas comido`;
+    return `Espero que estes listo para la siesta`;
   } else if (hour > 16 && hour <= 18) {
-    return `Buenas tardes, ultimo empujon!`;
+    return `Buenas tardes, ultimo empujon post-siesta!`;
   } else if (hour > 18 && hour <= 22) {
-    return `Esto ya son horas extras, ... piensa en parar pronto`;
+    return `Esto ya son horas extras, ... no vas a heredar la empresa`;
   } else {
-    return `Buenas noches, es hora de pensar en parar y descansar`;
+    return `Hola noctámbulo, es hora de ir a dormir, mañana el código sigue aquí`;
   }
 }
 

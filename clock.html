@@ -10,21 +10,23 @@
     <header>
       <a href="./index.html" aria-label="home">
         <span class="icon icon-home"></span>
-        <h2>Inicio</h2>
+        <h2 id="home">Inicio</h2>
       </a>
     </header>
     <main>
-      <div class="clock-digital">
-        <h1>Son las...</h1>
+      <section class="window clock-container">
+        <h2>
+          <a href="./clock.html" aria-label="reloj"> Ya son las:</a>
+        </h2>
 
         <div id="clock-display-container"></div>
-
         <div id="date-display-container">Fecha</div>
-
         <div id="phrase-display-container"></div>
-      </div>
+      </section>
     </main>
-
-    <script src="./js/clock.js"></script>
+    <footer></footer>
+    <script src="js/utils/clock.js"></script>
+    <script src="./js/script.js"></script>
+    <script type="module" src="js/utils/main.js"></script>
   </body>
 </html>

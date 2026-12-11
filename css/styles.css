@@ -7,7 +7,7 @@
   --color-border: #000;
   --color-text: #2b2b3a;
   --color-accent: #8fd3c7;
-  --color-icon: #2b2b3a;
+  --color-icon: #eae9e9;
 }
 
 .icon {
@@ -19,23 +19,24 @@
 }
 
 .icon-clock {
-  --icon: url(../assets/img/clock.svg);
+  --icon: url(../assets/svg/clock.svg);
 }
 .icon-password {
-  --icon: url(../assets/img/password.svg);
+  --icon: url(../assets/svg/password.svg);
 }
 .icon-url-list {
-  --icon: url(../assets/img/url.svg);
+  --icon: url(../assets/svg/url.svg);
 }
 .icon-weather {
-  --icon: url(../assets/img/weather.svg);
+  --icon: url(../assets/svg/weather.svg);
 }
 
 .icon-home {
-  --icon: url(../assets/img/home.svg);
+  --icon: url(../assets/svg/home.svg);
 }
 
-a:hover .icon {
+a:hover .icon,
+a:focus-visible .icon {
   background-color: var(--color-accent);
 }
 
@@ -45,6 +46,10 @@ body {
   font-style: normal;
   color: var(--color-text);
   font-size: 20px;
+  min-height: 100dvh;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
 }
 
 .window {
@@ -91,11 +96,15 @@ button:active {
   box-shadow: none;
 }
 
-#footerWidget nav {
+footer nav {
   display: flex;
   justify-content: center;
   gap: 10px;
   padding: 12px;
+}
+
+#home {
+  color: var(--color-icon);
 }
 
 #clock-display-container {

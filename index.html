@@ -7,20 +7,24 @@
     <link rel="stylesheet" href="./css/reset.css" />
     <link rel="stylesheet" href="./css/styles.css" />
   </head>
-  <body>
+  <body id="index-page">
     <header>
       <nav></nav>
     </header>
     <main>
       <section class="window clock-container">
-        <h2>Reloj</h2>
+        <h2>
+          <a href="./clock.html" aria-label="reloj"> Reloj</a>
+        </h2>
 
         <div id="clock-display-container"></div>
         <div id="date-display-container">Fecha</div>
         <div id="phrase-display-container"></div>
       </section>
       <section class="window weather-container">
-        <h2>Consulta mi tiempo</h2>
+        <h2>
+          <a href="./weather.html" aria-label="tiempo"> Consulta mi tiempo </a>
+        </h2>
         <div id="weather-display">
           <ul>
             weather widget
@@ -28,7 +32,11 @@
         </div>
       </section>
       <section class="window password-container">
-        <h2>Genera tu contraseña segura</h2>
+        <h2>
+          <a href="./pass-generator.html" aria-label="password"
+            >Genera tu contraseña segura</a
+          >
+        </h2>
         <div id="password-form" class="passwordForm">
           <label for="length"
             >Numero de caracteres de la Contraseña (12-50)</label
@@ -48,7 +56,11 @@
         </div>
       </section>
       <section class="window links-container">
-        <h2>Añade tu enlace</h2>
+        <h2>
+          <a href="./url-list.html" aria-label="lista de enlaces">
+            Añade tu enlace
+          </a>
+        </h2>
         <div id="link-input">
           <input
             type="text"
@@ -67,25 +79,11 @@
         <ul id="link-list-container"></ul>
       </section>
     </main>
-    <footer id="footerWidget">
-      <nav>
-        <a href="./clock.html" aria-label="reloj">
-          <span class="icon icon-clock"></span>
-        </a>
-        <a href="./pass-generator.html" aria-label="password">
-          <span class="icon icon-password"></span>
-        </a>
-        <a href="./url-list.html" aria-label="lista de enlaces">
-          <span class="icon icon-url-list"></span>
-        </a>
-        <a href="./weather.html" aria-label="tiempo">
-          <span class="icon icon-weather"></span>
-        </a>
-      </nav>
-    </footer>
-    <!-- <script type="module" src="./js/script.js"></script> -->
-    <script src="./js/clock.js"></script>
-    <script src="./js/pass-generator.js"></script>
-    <script src="./js/url-list.js"></script>
+    <footer id="footerWidget"></footer>
+    <script src="./js/utils/clock.js"></script>
+    <script src="./js/utils/pass-generator.js"></script>
+    <script src="./js/utils/url-list.js"></script>
+    <script src="./js/script.js"></script>
+    <script type="module" src="./js/utils/main.js"></script>
   </body>
 </html>
