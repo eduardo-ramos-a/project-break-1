@@ -49,7 +49,7 @@ function phrases(hour) {
   } else if (hour > 16 && hour <= 18) {
     return `Buenas tardes, ultimo empujon post-siesta!`;
   } else if (hour > 18 && hour <= 22) {
-    return `Esto ya son horas extras, ... no vas a heredar la empresa`;
+    return `Esto ya son horas extras,  no vas a heredar la empresa`;
   } else {
     return `Hola noctámbulo, es hora de ir a dormir, mañana el código sigue aquí`;
   }

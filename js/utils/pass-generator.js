@@ -1,19 +1,19 @@
 function generatePassword() {
   const lengthInput = document.getElementById("length");
-  const lenghtValue = parseInt(lengthInput.value);
+  const lengthValue = parseInt(lengthInput.value);
 
-  if (Number.isNaN(lenghtValue)) {
+  if (Number.isNaN(lengthValue)) {
     alert("Ingresa un numero entre 12 y 50");
     return;
-  } else if (lenghtValue < 12) {
+  } else if (lengthValue < 12) {
     alert("La longitud de la contraseña debe ser mayor que 12");
     return;
-  } else if (lenghtValue > 50) {
+  } else if (lengthValue > 50) {
     alert("La longitud de la contraseña debe ser menor que 50");
     return;
   }
 
-  const password = generateRandomPassword(lenghtValue);
+  const password = generateRandomPassword(lengthValue);
   const passwordResult = document.getElementById("password-result");
   passwordResult.innerText = password;
 }
@@ -46,4 +46,21 @@ function generateRandomPassword(lenghtValue) {
 document.getElementById("generate-password").addEventListener("click", (e) => {
   e.preventDefault();
   generatePassword();
+});
+
+const copyButton = document.getElementById("copy-password");
+
+copyButton.addEventListener("click", async () => {
+  const password = document.getElementById("password-result").textContent;
+  if (!password) {
+    return;
+  }
+
+  try {
+    await navigator.clipboard.writeText(password);
+    copyButton.textContent = "Copiado!";
+  } catch (error) {
+    console.log(error);
+    alert("No se puedo copiar la contraseña");
+  }
 });

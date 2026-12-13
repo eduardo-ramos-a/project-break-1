@@ -69,6 +69,12 @@ body {
   border-bottom: 1px solid var(--color-border);
 }
 
+.window h3 {
+  text-align: center;
+  margin: -12px -12px 12px;
+  border-bottom: 1px solid var(--color-border);
+}
+
 main {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -107,9 +113,18 @@ footer nav {
   color: var(--color-icon);
 }
 
+.clock-container {
+  display: flex;
+  flex-direction: column;
+}
+
 #clock-display-container {
   font-size: 48px;
   text-align: center;
+  margin-top: auto;
+  background-color: whitesmoke;
+  border: 1px solid var(--color-border);
+  box-shadow: 2px 2px 0 var(--color-border);
 }
 
 #date-display-container {
@@ -121,6 +136,7 @@ footer nav {
   font-size: 30px;
   text-align: center;
   padding: 20px 20px;
+  margin-bottom: auto;
 }
 
 #link-list-container li {
@@ -135,6 +151,14 @@ footer nav {
   text-decoration: underline;
 }
 
+#link-list-container li {
+  margin-top: 10px;
+  padding: 12px;
+  background-color: whitesmoke;
+  border: 1px solid var(--color-border);
+  box-shadow: 2px 2px 0 var(--color-border);
+}
+
 #link-input,
 #password-form {
   display: flex;
@@ -142,6 +166,65 @@ footer nav {
   gap: 8px;
 }
 
+#password-result {
+  padding: 12px;
+  background-color: whitesmoke;
+  border: 1px solid var(--color-border);
+  box-shadow: 2px 2px 0 var(--color-border);
+}
+
 #link-input input {
   flex: 1 1 140px;
+}
+
+#forecast-weather {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 4px 4px 12px;
+  margin: 15px 0px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+}
+
+.forecast-grades {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex-shrink: 0;
+  min-width: 72px;
+  gap: 4px;
+  padding: 8px;
+  background-color: whitesmoke;
+  border: 1px solid var(--color-border);
+  box-shadow: 2px 2px 0 var(--color-border);
+}
+
+.forecast-grades span {
+  font-weight: bold;
+  border-top: 1px dotted var(--color-border);
+  width: 100%;
+  text-align: center;
+  scroll-snap-align: start;
+}
+
+.current-data {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+  padding: 18px;
+}
+
+.current-grades,
+.current-feel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 18px;
+  background-color: whitesmoke;
+  border: 1px solid var(--color-border);
+  box-shadow: 2px 2px 0 var(--color-border);
+  line-height: 30px;
 }

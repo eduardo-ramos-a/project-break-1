@@ -25,11 +25,8 @@
         <h2>
           <a href="./weather.html" aria-label="tiempo"> Consulta mi tiempo </a>
         </h2>
-        <div id="weather-display">
-          <ul>
-            weather widget
-          </ul>
-        </div>
+        <div id="weather-display"></div>
+        <ul id="forecast-weather"></ul>
       </section>
       <section class="window password-container">
         <h2>
@@ -53,6 +50,7 @@
             Generar Contraseña
           </button>
           <div id="password-result" class="password-result"></div>
+          <button type="button" id="copy-password">Copiar</button>
         </div>
       </section>
       <section class="window links-container">
@@ -83,6 +81,8 @@
     <script src="./js/utils/clock.js"></script>
     <script src="./js/utils/pass-generator.js"></script>
     <script src="./js/utils/url-list.js"></script>
+    <script type="module" src="./js/utils/weather.js"></script>
+
     <script src="./js/script.js"></script>
     <script type="module" src="./js/utils/main.js"></script>
   </body>
