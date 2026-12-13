@@ -149,6 +149,7 @@ footer nav {
 
 #link-list-container a {
   text-decoration: underline;
+  overflow-wrap: anywhere;
 }
 
 #link-list-container li {
@@ -171,6 +172,7 @@ footer nav {
   background-color: whitesmoke;
   border: 1px solid var(--color-border);
   box-shadow: 2px 2px 0 var(--color-border);
+  overflow-wrap: anywhere;
 }
 
 #link-input input {
