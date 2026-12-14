@@ -14,8 +14,11 @@ function generatePassword() {
   }
 
   const password = generateRandomPassword(lengthValue);
-  const passwordResult = document.getElementById("password-result");
-  passwordResult.innerText = password;
+  const passwordTemplate = `
+  <div id="password-result" class="password-result">${password}</div>
+`;
+  const passwordResult = document.getElementById("password-output");
+  passwordResult.innerHTML = passwordTemplate;
 }
 
 function generateRandomPassword(lenghtValue) {
