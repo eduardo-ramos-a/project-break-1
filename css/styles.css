@@ -18,6 +18,11 @@
   mask: var(--icon) center / contain no-repeat;
 }
 
+.page-icon {
+  width: 40px;
+  height: 40px;
+}
+
 .icon-clock {
   --icon: url(../assets/svg/clock.svg);
 }

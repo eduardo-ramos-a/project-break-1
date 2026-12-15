@@ -19,4 +19,14 @@ const footer = `
       </nav>
 `;
 
-export { footer };
+//icon
+const icon = `   
+        <link
+          rel="icon"
+          href="https://res.cloudinary.com/imgxivac/image/upload/v1797327622/weather-vane.png"
+          type="image/x-icon"
+          class="page-icon"
+        />
+`;
+
+export { footer, icon };
