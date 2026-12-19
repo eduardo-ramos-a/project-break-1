@@ -126,7 +126,7 @@ footer nav {
 #clock-display-container {
   font-size: 48px;
   text-align: center;
-  margin-top: auto;
+  align-items: center;
   background-color: whitesmoke;
   border: 1px solid var(--color-border);
   box-shadow: 2px 2px 0 var(--color-border);
@@ -135,6 +135,7 @@ footer nav {
 #date-display-container {
   font-size: 25px;
   text-align: center;
+  align-items: center;
 }
 
 #phrase-display-container {

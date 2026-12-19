@@ -1,4 +1,4 @@
-const indexPage = document.getElementById("index-page");
+const clockPage = document.querySelector(".clock-container");
 const clock = () => {
   const date = new Date();
   const hour = date.getHours();
@@ -19,8 +19,8 @@ const clock = () => {
   clockContainer.innerText = outputTime;
   dateContainer.innerText = formattedDate;
 
-  if (!indexPage) {
-    const phrase = phrases(hour);
+  if (clockPage) {
+    const phrase = phrases(hour, minutes);
     phraseContainer.innerText = phrase;
   }
 };
@@ -37,18 +37,20 @@ const outputDate = (date) => {
   return `${dayF}/${monthF}/${yearF}`;
 };
 
-function phrases(hour) {
-  if (hour >= 0 && hour <= 7) {
+function phrases(hour, minutes) {
+  const totalMinutes = hour * 60 + minutes;
+
+  if (totalMinutes >= 0 * 60 && totalMinutes <= 7 * 60) {
     return `Voy a hacer que no te veo. Apaga y sigue mañana`;
-  } else if (hour > 7 && hour <= 12) {
+  } else if (totalMinutes >= 7 * 60 && totalMinutes <= 12 * 60) {
     return `Buenos días, desayuna fuerte y a darle al código`;
-  } else if (hour > 12 && hour <= 14) {
+  } else if (totalMinutes >= 12 * 60 && totalMinutes <= 14 * 60) {
     return `Sigue un poco más, pero no olvides comer algo`;
-  } else if (hour > 14 && hour <= 16) {
+  } else if (totalMinutes >= 14 * 60 && totalMinutes <= 16 * 60) {
     return `Espero que estes listo para la siesta`;
-  } else if (hour > 16 && hour <= 18) {
+  } else if (totalMinutes >= 16 * 60 && totalMinutes <= 18 * 60) {
     return `Buenas tardes, ultimo empujon post-siesta!`;
-  } else if (hour > 18 && hour <= 22) {
+  } else if (totalMinutes >= 18 * 60 && totalMinutes < 22 * 60) {
     return `Esto ya son horas extras,  no vas a heredar la empresa`;
   } else {
     return `Hola noctámbulo, es hora de ir a dormir, mañana el código sigue aquí`;
