@@ -7,20 +7,23 @@ let savedLinks = JSON.parse(localStorage.getItem("links")) ?? [];
 
 addLinkBtn.addEventListener("click", () => {
   const name = linkName.value;
+  const id = Date.now();
   let url = linkInput.value;
 
-  if (url && !url.startsWith("https://")) {
+  if (url && url.startsWith("http://")) {
+    url = url.replace("http://", "https://");
+  } else if (url && !url.startsWith("https://")) {
     url = "https://" + url;
   }
 
   if (name && url) {
-    savedLinks.push({ name, url });
+    savedLinks.push({ name, url, linkId: id });
     localStorage.setItem("links", JSON.stringify(savedLinks));
     displayLinks();
   }
 });
 
-function createLinkItem(name, url) {
+function createLinkItem(name, url, linkId) {
   const linkItem = document.createElement("li");
   const linkElement = document.createElement("a");
   const deleteButton = document.createElement("button");
@@ -31,9 +34,7 @@ function createLinkItem(name, url) {
 
   deleteButton.textContent = "X";
   deleteButton.addEventListener("click", () => {
-    savedLinks = savedLinks.filter(
-      (link) => link.name !== name || link.url !== url,
-    );
+    savedLinks = savedLinks.filter((link) => link.linkId !== linkId);
     localStorage.setItem("links", JSON.stringify(savedLinks));
     linkList.removeChild(linkItem);
   });
@@ -48,7 +49,7 @@ function displayLinks() {
   linkList.innerHTML = "";
 
   savedLinks.forEach((link) => {
-    const linkItem = createLinkItem(link.name, link.url);
+    const linkItem = createLinkItem(link.name, link.url, link.linkId);
     linkList.appendChild(linkItem);
   });
 }
