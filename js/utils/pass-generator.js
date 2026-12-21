@@ -1,6 +1,6 @@
 function generatePassword() {
   const lengthInput = document.getElementById("length");
-  const lengthValue = parseInt(lengthInput.value);
+  const lengthValue = parseInt(lengthInput.value, 10);
 
   if (Number.isNaN(lengthValue)) {
     alert("Ingresa un numero entre 12 y 50");
@@ -21,7 +21,7 @@ function generatePassword() {
   passwordResult.innerHTML = passwordTemplate;
 }
 
-function generateRandomPassword(lenghtValue) {
+function generateRandomPassword(lengthValue) {
   const upperCase = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
   const lowerCase = "abcdefghijklmnopqrstuvwxyz";
   const numbers = "0123456789";
@@ -35,7 +35,7 @@ function generateRandomPassword(lenghtValue) {
   password += symbols.charAt(Math.floor(Math.random() * symbols.length));
   password += numbers.charAt(Math.floor(Math.random() * numbers.length));
 
-  for (let i = password.length; i < lenghtValue; i++) {
+  for (let i = password.length; i < lengthValue; i++) {
     password += allChars.charAt(Math.floor(Math.random() * allChars.length));
   }
   password = password
@@ -63,7 +63,6 @@ copyButton.addEventListener("click", async () => {
     await navigator.clipboard.writeText(password);
     copyButton.textContent = "Copiado!";
   } catch (error) {
-    console.log(error);
     alert("No se puedo copiar la contraseña");
   }
 });

@@ -12,7 +12,6 @@ async function getWeather(city) {
     currentWeather(weather);
     weatherForecast(weather);
   } catch (error) {
-    console.log(error);
     document.getElementById("weather-display").textContent =
       "No se pudo cargar el tiempo";
   }
